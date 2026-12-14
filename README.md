@@ -10,7 +10,8 @@ made for this game — nothing is copied from another title.
 <p align="center"><img src="docs/icon.png" alt="Emberfall Legends icon" width="160"></p>
 
 **Download:** grab `emberfall-legends-1.0.apk` from the
-[Releases](../../releases) page and install it on any Android 7.0 (API 24) or newer phone.
+[Releases](https://github.com/Gilanoix31/emberfall-legends/releases) page and install it on any
+Android 7.0 (API 24) or newer phone.
 
 No ads. No in-app purchases. No accounts. No network permission. Just the game.
 
@@ -63,10 +64,10 @@ No ads. No in-app purchases. No accounts. No network permission. Just the game.
 
 | Chapter | Stages | Places |
 |---|---|---|
-| I — Ashen Shore | 1-1 … 1-6 | Black Sand, Wreck of the Pale Gull, Cinder Pools, The Salt Chapel, Ashen Gate |
-| II — Hollow Pine | 2-1 … 2-6 | The Listening Woods, Rootway, Antler Shrine, The Hollow Pine |
-| III — The Sunken Vault | 3-1 … 3-6 | Tidewell Stair, Drowned Archive, The Gold Vault, The Drowned King |
-| IV — Emberfall Citadel | 4-1 … 4-6 | The Long Bridge, Cinder Ramparts, Throne of Ash, Emberfall Avatar |
+| I — Ashen Shore | 1-1 … 1-6 | Black Sand · Wreck of the Pale Gull · Cinder Pools · The Salt Chapel · Ashen Gate · The Charred Warden |
+| II — Hollow Pine | 2-1 … 2-6 | The Listening Woods · Rootway · Hollow Market · The Green Chapel · Thistle Gate · Mother Thistle |
+| III — The Sunken Vault | 3-1 … 3-6 | Tidewell Stair · The Counting Room · Drowned Barracks · The Gilded Hall · Throne Approach · The Drowned King |
+| IV — Emberfall Citadel | 4-1 … 4-6 | The Long Bridge · Cinder Bazaar · The Furnace Road · Hall of Wardens · The Last Door · Emberfall Avatar |
 
 Six bosses exist in the game: four guard the story chapters — **The Charred Warden**, **Mother
 Thistle**, **The Drowned King** and the **Emberfall Avatar** — while the **Hollow Star** and
@@ -80,12 +81,12 @@ more Ember Shards the deeper you go.
 
 | Hero | Role | Skill |
 |---|---|---|
-| **Seren** — Ashen Warden | Balanced knight | Shieldwall: shield + thorns |
-| **Kael** — Emberblade | Burst damage | Ember Cleave: heavy cleave |
-| **Lyra** — Thornwitch | Sustained damage | Bramble Volley: multi-hit |
-| **Vex** — Nightblade | Assassin | Shadowstep: guaranteed crit |
-| **Solenne** — Voidpriest | Control / heal | Void Mend: heal + chill |
-| **Bram** — Ironsworn | Tank | Iron Guard: taunt + fortify |
+| **Seren** — The Ashen Warden | Bulwark | Aegis Bash: 220% hit, stun and shield |
+| **Kael** — Emberblade | Berserker | Cinder Cleave: 150% to all foes, burn |
+| **Lyra** — Frostweaver | Arcanist | Glacial Nova: freeze all, 120% each |
+| **Vex** — Nightshade | Assassin | Umbral Strike: 380%, always crits, executes |
+| **Solenne** — Dawnpriest | Oracle | Radiant Mend: heal 32% and scorch all |
+| **Bram** — Wildcaller | Ranger | Volley: three arrows and a pet haste |
 
 Heroes are unlocked with Gold, Gems or story progress and can be ascended with duplicates.
 
