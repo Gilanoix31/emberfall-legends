@@ -187,7 +187,8 @@ The test suite drives the real game code in jsdom:
 npm install jsdom        # only for tests
 node tests/logic.js      # systems, economy, gacha, save, combat balance
 node tests/balance.js    # difficulty curve probe at several gear levels
-node tests/playthrough.js# full UI run from stage select to result screen
+python3 -m http.server 8123 &   # playthrough drives the real page over HTTP
+node tests/playthrough.js       # full UI run from stage select to result screen
 ```
 
 `docs/TESTING.md` records the current results.
