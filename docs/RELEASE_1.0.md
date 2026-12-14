@@ -34,4 +34,5 @@ Requirements: Android 7.0 (API 24) or newer. No special CPU — the APK has no n
   the repository.
 
 Full details: [README](https://github.com/Gilanoix31/emberfall-legends#readme) ·
-[design notes](docs/DESIGN.md) · [test results](docs/TESTING.md)
+[design notes](https://github.com/Gilanoix31/emberfall-legends/blob/main/docs/DESIGN.md) ·
+[test results](https://github.com/Gilanoix31/emberfall-legends/blob/main/docs/TESTING.md)
