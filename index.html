@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0b0912">
+<meta name="color-scheme" content="dark">
+<title>Emberfall Legends</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="bg" aria-hidden="true">
+  <canvas id="bg-canvas"></canvas>
+  <div class="bg-grain"></div>
+  <div class="bg-vignette"></div>
+</div>
+
+<main id="app" role="main"></main>
+
+<div id="toasts" aria-live="polite" aria-atomic="false"></div>
+<div id="modal-root"></div>
+<div id="boot">
+  <div class="boot-emblem">
+    <svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true">
+      <path d="M32 3 58 16v20c0 14-11 22-26 25C17 58 6 50 6 36V16Z" fill="none" stroke="url(#bg1)" stroke-width="2.5"/>
+      <path d="M32 16c5 6 8 9 8 14a8 8 0 0 1-16 0c0-5 3-8 8-14Z" fill="url(#bg1)"/>
+      <defs><linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd79a"/><stop offset=".55" stop-color="#ff7a3d"/><stop offset="1" stop-color="#b23bff"/></linearGradient></defs>
+    </svg>
+  </div>
+  <div class="boot-title">EMBERFALL</div>
+  <div class="boot-sub">LEGENDS</div>
+  <div class="boot-bar"><i></i></div>
+  <div class="boot-note">Forging the board…</div>
+</div>
+
+<noscript>This game needs JavaScript enabled.</noscript>
+
+<script src="js/core/util.js"></script>
+<script src="js/core/audio.js"></script>
+<script src="js/core/render.js"></script>
+<script src="js/data/rarity.js"></script>
+<script src="js/data/items.js"></script>
+<script src="js/data/heroes.js"></script>
+<script src="js/data/enemies.js"></script>
+<script src="js/data/relics.js"></script>
+<script src="js/data/meta.js"></script>
+<script src="js/data/story.js"></script>
+<script src="js/data/gacha.js"></script>
+<script src="js/game/save.js"></script>
+<script src="js/game/profile.js"></script>
+<script src="js/game/loot.js"></script>
+<script src="js/game/combat.js"></script>
+<script src="js/game/board.js"></script>
+<script src="js/ui/components.js"></script>
+<script src="js/ui/views.js"></script>
+<script src="js/ui/router.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

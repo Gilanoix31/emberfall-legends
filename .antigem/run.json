@@ -1,0 +1,25 @@
+{
+  "version": "1.0",
+  "configurations": [
+    {
+      "name": "Build signed APK",
+      "type": "terminal",
+      "command": "cd android && ./build.sh"
+    },
+    {
+      "name": "Install with Android's installer",
+      "type": "terminal",
+      "command": "termux-open android/emberfall-legends-1.0.apk"
+    },
+    {
+      "name": "Run logic tests",
+      "type": "terminal",
+      "command": "node tests/logic.js"
+    },
+    {
+      "name": "Full playthrough test",
+      "type": "terminal",
+      "command": "node tests/playthrough.js"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# dependencies / test tooling
+node_modules
+package-lock.json
+
+# generated Android build output
+android/assets/
+android/build/
+android/*.apk
+android/*.apk.idsig
+android/*.keystore
+dist/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log
